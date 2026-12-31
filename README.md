@@ -13,7 +13,7 @@ Course project for ME 228 Applied Data Science and Machine Learning at IIT Bomba
 
 ## Result
 
-The best model is a random forest with limited depth. On the 90,954 samples in `test.csv`:
+The best model is a random forest with limited depth. On the 90,954 samples in `data/test.csv`:
 
 | Measure | Value |
 |---|---|
@@ -27,13 +27,13 @@ Without the depth limit, the forest scored almost perfectly on the training data
 
 ```bash
 pip install numpy pandas scipy scikit-learn imbalanced-learn statsmodels matplotlib seaborn plotly tqdm notebook
-jupyter notebook 22B4508.ipynb
+jupyter notebook machine_failure.ipynb
 ```
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `22B4508.ipynb` | Full analysis |
-| `train.csv`, `test.csv` | Data: 136,429 training and 90,954 test samples |
-| `22B4508.pdf`, `22B4508.pptx` | Slides |
+| `machine_failure.ipynb` | Full analysis |
+| `data/` | 136,429 training and 90,954 test samples |
+| `docs/` | Slides |
